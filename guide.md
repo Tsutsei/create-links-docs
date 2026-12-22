@@ -25,7 +25,7 @@ Under **Save as a shared link** give the link a name and click **Save link**. Yo
 - Change a saved link later in **Saved links → Edit**; every place that uses the short link follows.
 - **Duplicate** starts a new saved link from an existing one – handy for similar links in other spaces or work types.
 - With more than a few links, **Find a saved link** searches names, spaces, work types and summaries.
-- **Delete** removes it; the short link then explains that it no longer exists.
+- **Delete** asks you to confirm with **Delete for everyone** – people may still use the short link in pages, e-mails or bookmarks – and removes it; the short link then explains that it no longer exists.
 - Space admins can save, change and delete links of their spaces, Jira admins of all spaces. Everyone sees the saved links of the spaces they can browse.
 
 ## A create menu in every space
