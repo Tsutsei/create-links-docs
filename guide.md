@@ -61,4 +61,4 @@ The create dialog opens at once. After creating, the new work item's key is show
 If a link contains a value that cannot be used (for example an invalid priority id) or a parameter that is not a field, the page tells you which one was left out – the rest is still filled in.
 
 ## Licence
-Create Links is free for sites with up to 10 users. On larger sites it needs an active subscription; without it links do not open and the page says so.
+Create Links is free for sites with up to 10 users. On larger sites it needs an active subscription. When the subscription ends, links that people already share keep opening and you can still build and convert links; saving, changing and deleting saved links is off until the licence is renewed.

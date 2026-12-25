@@ -33,3 +33,6 @@ No. Anyone on the site who has the short link sees its values in the create dial
 
 **What happens to links after uninstalling?**
 They stop working; saved links are deleted with the app's data.
+
+**What happens when the licence ends?**
+Links you already share keep opening. Saving, changing and deleting saved links is off until the licence is renewed.
